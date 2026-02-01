@@ -1,0 +1,256 @@
+@media (max-width:767px){
+.Big-Plans{
+    display: flex;
+    flex-direction: column;
+    background: lightblue;
+    color: azure;
+    text-align: center;
+    align-items: center;
+ font-family: sans-serif;
+font-weight: bold;
+}
+.plans button{
+    background: dodgerblue;
+    color: white;
+    border: none;
+    width: 25vw;
+    height: 5vh;
+    border-radius: 10px;
+}
+}
+.Project-Plan{
+    background: lightblue;
+    color: azure;
+    text-align: center;
+    padding-top: 25px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+.Big-Plans{
+    align-items: center;
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+}
+.plans{
+    background: skyblue;
+    box-shadow:7px 6px 7px 4px gray;
+    margin-bottom: 50px;
+    width: 300px;
+    padding:20px 15px ;
+    text-align: center;
+    border-radius: 10px;
+}
+.plans button{
+    background: dodgerblue;
+    color: white;
+    border: none;
+    width: 15vw;
+    height: 5vh;
+    border-radius: 10px;
+}
+.copy{
+   text-align: center;
+   background: darkblue;
+   color: grey;
+   font-size: medium;
+   font-family: cursive;
+   padding: 15px 10px;
+   border-radius: 0px 0px 10px 10px;
+}
+.soci-link{
+    display: flex;
+    flex-direction: column;
+}
+.soci-link a{
+    text-decoration: none;
+}
+footer img{
+    background: skyblue;
+    width: 150px;
+    height: 150px;
+}
+@media(max-width:767px){
+    footer{
+       display: flex;
+       flex-direction: column;
+        background-color: skyblue;
+        /* padding: 15px 25px; */
+        text-align: center;
+        color: white;
+        gap: 40px;
+        font-size: 20px;
+        font-family: cursive;
+    }
+
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    background-color: skyblue;
+    padding: 15px 25px;
+    color: white;
+    font-size: 23px;
+    font-family: cursive;
+}
+
+body{
+margin: 0;
+padding: 0;
+list-style: none;
+box-sizing: border-box;
+}
+nav{
+    height: 6rem;
+    background: beige;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 4rem;
+    font-family: cursive;
+    border-radius: 10px 10px 0px 0px;
+}
+.logo a{
+text-decoration: none;
+font-size: 2rem;
+color: black;
+}
+.menu{
+    display: flex;
+color: white;
+    gap: 5rem;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+}
+.logo img{
+    border-radius: 50%;
+    width: 190px;
+    height: 190px;
+    padding: 15px;
+    font-size: 1.8rem;
+  background: beige;
+}
+.menu a{
+     text-decoration: none;
+     color:black;
+     font-size:20px;
+}
+header{
+height: 100vh;
+    background-image: url("./Images/Sports\ hub.jpg");
+background-repeat: no-repeat;
+background-size: cover;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+font-family: cursive;
+}
+header h1{
+    font-size: 2.5rem;
+background-color: teal;
+color: azure;
+border-radius: 5px;
+padding:35px 40px;
+margin-bottom: 5px;
+text-align: center;
+}
+header p{
+    font-size: 2rem;
+background-color: navy;
+color: azure;
+border-radius: 5px;
+padding: 25px 30px;
+margin-top: 5px;
+text-align: center;
+}
+.cards{
+    display: flex;
+    margin-top: 15px;
+    gap: 100px;
+}
+.card img{
+    width:195px;
+    height:195px;
+    border-radius: 100%;
+}
+.card{
+    width: 200px;
+}
+section{
+    background-color: beige;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+font-family: cursive;
+}
+
+ /* Mobile responsiveness */
+@media (max-width:767px){
+    .cards{
+        display: flex;
+        flex-direction: column;
+    }
+}
+article{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.plate{
+    background-color: lightskyblue;
+    width: 750px;
+    display: flex;
+    gap: 15px;
+    padding: 10px;
+    margin: 40px 0px;
+    font-family:cursive;
+
+    border:0px 0px 0px 5px midnightblue ;
+}
+@media (max-width:767px) {
+    .plate{
+        background-color: lightskyblue;
+        width: 300px;
+        display: flex;
+        gap: 8px;
+        padding: 6.7px 10px;
+        margin: 40px 0px;
+    }
+
+    .plate img{
+        width: 150px;
+        height: 150px;
+        margin-top: 20px;
+    }
+    /* ========= Nav Menu ====== */
+    .menu{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        background: skyblue;
+        color: white;
+        margin-top: 2rem;
+        z-index: 10px;
+        height: 170px;
+        width: 30%;
+        padding: 10px 20px 10px 20px ;
+    }
+    .menu a{
+        color: azure;
+    }
+    .logo a{
+        font-size: 1.8rem;
+    }
+    .logo img{
+       width: 100px;
+       height: 100px;
+    }
+    nav{
+        padding: 0px 10px;
+    }
+}
